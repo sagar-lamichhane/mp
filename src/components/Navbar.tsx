@@ -7,12 +7,9 @@ const Navbar = () => {
         Logo
       </div>
       <div className="absolute text-white right-10">
-          <span className="mr-4">
+          <span className="">
           About 
           </span>
-          <span>
-          Login  
-          </span> 
       </div>
     </div>
   )
